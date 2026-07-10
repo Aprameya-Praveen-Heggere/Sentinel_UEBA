@@ -10,7 +10,7 @@ Unlike traditional security tools that just look for known bad files (viruses), 
 
 ## 🏗️ How It Works: The Core Intelligence
 
-Sentinel doesn't rely on just one algorithm. It uses a **Hybrid AI Ensemble**—a team of three different AI models working together to catch what others miss.
+Sentinel doesn't rely on just one algorithm. It uses a **Hybrid AI Ensemble Model**—a team of three different AI models working together to catch what others miss.
 
 ### 1. The "Whistleblower" (Isolation Forest)
 **Concept:** Imagine a crowded room. Most people are standing in groups talking. One person is standing alone in the corner wearing a mask. You spot them immediately because they are *isolated* from the norm.
@@ -18,7 +18,7 @@ Sentinel doesn't rely on just one algorithm. It uses a **Hybrid AI Ensemble**—
 *   **For the Non-AI Person:** This model looks at the entire company's data and identifies actions that are mathematically rare. If 4,999 employees log in from New York and one logs in from North Korea, this model flags it.
 *   **For the AI Engineer:** We utilize an **Isolation Forest**, an unsupervised algorithm that explicitly isolates anomalies rather than profiling normal points. It constructs an ensemble of random decision trees. Anomalies (rare events) have shorter path lengths in these trees because they are easier to separate from the dense clusters of normal data. We use this for **global outlier detection**.
 
-### 2. The "Psychologist" (Behavioral Autoencoder)
+### 2. The "Psychologist" (Behavioral Auto-encoder)
 **Concept:** Your spouse knows your habits. If you suddenly buy flowers on a Tuesday when you usually only buy them on anniversaries, they know something is up. They aren't comparing you to *other people*; they are comparing you to *yourself*.
 
 *   **For the Non-AI Person:** This model learning the unique "heartbeat" of every single user. It knows that "User A usually works 9-5 and accesses Finance folders." If User A suddenly logs in at 3 AM and accesses Engineering blueprints, this model triggers an alarm, even if other people do that all the time.
